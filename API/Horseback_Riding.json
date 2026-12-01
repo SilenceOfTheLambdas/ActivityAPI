@@ -1,0 +1,11 @@
+{
+  "ActivityDescription": "Join a guided countryside horseback ride suitable for beginners, with a horse matching session and basic riding instruction.",
+  "ActivityName": "Horseback Riding",
+  "ActivityPrice": 78.25,
+  "AgeRestriction": 10,
+  "CancellationPolicy": "Free cancellation up to 24 hours before the ride.",
+  "CapacityLimit": 6,
+  "pyGUID": "e61b9ad3-76ec-48bb-9328-b6e51435ddf2",
+  "Location": "Green Meadows Ranch",
+  "Provider": "Meadow Trail Riding"
+}

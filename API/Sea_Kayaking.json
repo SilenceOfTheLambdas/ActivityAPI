@@ -1,0 +1,11 @@
+{
+  "ActivityDescription": "Paddle along a sheltered coastal route with an experienced guide, exploring coves and observing local wildlife.",
+  "ActivityName": "Sea Kayaking",
+  "ActivityPrice": 64.00,
+  "AgeRestriction": 12,
+  "CancellationPolicy": "Free cancellation up to 24 hours before the scheduled tour.",
+  "CapacityLimit": 10,
+  "pyGUID": "d2ca68be-4d7f-4e0e-bf21-ae4e0e8c5f19",
+  "Location": "Harbor Cove, Ocean Bay",
+  "Provider": "Coastal Paddle Tours"
+}

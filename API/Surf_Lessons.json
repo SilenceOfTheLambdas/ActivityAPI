@@ -1,0 +1,11 @@
+{
+  "ActivityDescription": "Learn surfing fundamentals on a protected beach with a professional instructor, including ocean safety and guided practice.",
+  "ActivityName": "Surf Lessons",
+  "ActivityPrice": 55.75,
+  "AgeRestriction": 8,
+  "CancellationPolicy": "Free cancellation up to 12 hours before the lesson.",
+  "CapacityLimit": 12,
+  "pyGUID": "c42a6fd8-3cb5-49bc-b57e-c1398a7d33ab",
+  "Location": "Sunset Beach, Pacific Coast",
+  "Provider": "Wave Academy"
+}

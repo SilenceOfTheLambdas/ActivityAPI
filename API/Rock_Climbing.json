@@ -1,0 +1,11 @@
+{
+  "ActivityDescription": "Climb natural rock faces with a certified guide, including a safety briefing, equipment fitting, and beginner-friendly routes.",
+  "ActivityName": "Rock Climbing",
+  "ActivityPrice": 89.50,
+  "AgeRestriction": 14,
+  "CancellationPolicy": "Free cancellation up to 48 hours before the scheduled climb.",
+  "CapacityLimit": 8,
+  "pyGUID": "b87d3c41-9a24-4bd6-8f63-52a2015b8ce7",
+  "Location": "Summit Ridge, Blue Mountain",
+  "Provider": "Vertical Edge Adventures"
+}

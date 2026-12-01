@@ -1,0 +1,11 @@
+{
+  "ActivityDescription": "Experience a thrilling supervised bungee jump from a 200-foot platform with a professionally trained jumpmaster and all required safety equipment.",
+  "ActivityName": "Bungee Jumping",
+  "ActivityPrice": 129.99,
+  "AgeRestriction": 18,
+  "CancellationPolicy": "Free cancellation up to 24 hours before the scheduled jump.",
+  "CapacityLimit": 12,
+  "pyGUID": "4f3df1e7-8d21-4f39-a9d7-3bdc64f17ae2",
+  "Location": "Gravity Point, Adventure Park",
+  "Provider": "Peak Adrenaline Experiences"
+}

@@ -1,0 +1,11 @@
+{
+  "ActivityDescription": "Soar through the forest canopy on a guided zip line circuit featuring multiple platforms and scenic treetop views.",
+  "ActivityName": "Zip Line Tour",
+  "ActivityPrice": 95.00,
+  "AgeRestriction": 12,
+  "CancellationPolicy": "Free cancellation up to 36 hours before the tour.",
+  "CapacityLimit": 14,
+  "pyGUID": "2fc72a8e-91dd-4e6d-a62f-6715bc3d14e9",
+  "Location": "Canopy Reserve, Pine Valley",
+  "Provider": "Treetop Adventure Park"
+}
