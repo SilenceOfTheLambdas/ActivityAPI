@@ -3,6 +3,7 @@
     {
       "ActivityDescription": "Experience a thrilling supervised bungee jump from a 200-foot platform with a professionally trained jumpmaster and all required safety equipment.",
       "ActivityName": "Bungee Jumping",
+      "id": "bungee-jumping",
       "ActivityPrice": 129.99,
       "AgeRestriction": 18,
       "CancellationPolicy": "Free cancellation up to 24 hours before the scheduled jump.",
@@ -14,6 +15,7 @@
     {
       "ActivityDescription": "Climb natural rock faces with a certified guide, including a safety briefing, equipment fitting, and beginner-friendly routes.",
       "ActivityName": "Rock Climbing",
+      "id": "rock-climbing",
       "ActivityPrice": 89.50,
       "AgeRestriction": 14,
       "CancellationPolicy": "Free cancellation up to 48 hours before the scheduled climb.",
@@ -25,6 +27,7 @@
     {
       "ActivityDescription": "Paddle along a sheltered coastal route with an experienced guide, exploring coves and observing local wildlife.",
       "ActivityName": "Sea Kayaking",
+      "id": "sea-kayaking",
       "ActivityPrice": 64.00,
       "AgeRestriction": 12,
       "CancellationPolicy": "Free cancellation up to 24 hours before the scheduled tour.",
@@ -36,6 +39,7 @@
     {
       "ActivityDescription": "Float above the countryside at sunrise and enjoy panoramic views during a guided hot air balloon flight.",
       "ActivityName": "Hot Air Balloon Ride",
+      "id": "hot-air-balloon-ride",
       "ActivityPrice": 215.00,
       "AgeRestriction": 8,
       "CancellationPolicy": "Full refund if cancelled at least 72 hours before departure.",
@@ -47,6 +51,7 @@
     {
       "ActivityDescription": "Join a guided countryside horseback ride suitable for beginners, with a horse matching session and basic riding instruction.",
       "ActivityName": "Horseback Riding",
+      "id": "horseback-riding",
       "ActivityPrice": 78.25,
       "AgeRestriction": 10,
       "CancellationPolicy": "Free cancellation up to 24 hours before the ride.",
@@ -58,6 +63,7 @@
     {
       "ActivityDescription": "Learn surfing fundamentals on a protected beach with a professional instructor, including ocean safety and guided practice.",
       "ActivityName": "Surf Lessons",
+      "id": "surf-lessons",
       "ActivityPrice": 55.75,
       "AgeRestriction": 8,
       "CancellationPolicy": "Free cancellation up to 12 hours before the lesson.",
@@ -69,6 +75,7 @@
     {
       "ActivityDescription": "Soar through the forest canopy on a guided zip line circuit featuring multiple platforms and scenic treetop views.",
       "ActivityName": "Zip Line Tour",
+      "id": "zip-line-tour",
       "ActivityPrice": 95.00,
       "AgeRestriction": 12,
       "CancellationPolicy": "Free cancellation up to 36 hours before the tour.",
