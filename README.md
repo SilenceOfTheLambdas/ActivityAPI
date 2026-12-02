@@ -3,8 +3,9 @@ A placeholder API for a list of Activities for a PEGA application
 
 ## Activity files
 
-Each activity has an individual JSON file in `API/`. The aggregate response for a list
-operation is available in `API/ActivityList.json`.
+Each activity has an individual JSON file in `API/`, named after its `ActivityName`
+property. The aggregate response for a list operation is available in
+`API/ActivityList.json`.
 
 ## Populating `D_ListActivityInfo` in Pega
 
